@@ -1,1 +1,11 @@
-{}
+{
+  "title": "Multiple deadline Assignments",
+  "description": "Organize assignments with multiple deadlines in one place, helping students track due dates and stay on top of their coursework.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
